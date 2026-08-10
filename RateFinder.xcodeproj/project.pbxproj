@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BE5F39A1C9EBEF20095FBAB /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BE5F3991C9EBEF20095FBAB /* Images.xcassets */; };
+		0BE5F39D1C9EBEF20095FBAB /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0BE5F39B1C9EBEF20095FBAB /* LaunchScreen.xib */; };
+		0BE5F3A91C9EBEF20095FBAB /* RateFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE5F3A81C9EBEF20095FBAB /* RateFinderTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0BE5F3A31C9EBEF20095FBAB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0BE5F3811C9EBEF20095FBAB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0BE5F3881C9EBEF20095FBAB;
+			remoteInfo = RateFinder;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0BE5F3891C9EBEF20095FBAB /* RateFinder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RateFinder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BE5F38D1C9EBEF20095FBAB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0BE5F3991C9EBEF20095FBAB /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		0BE5F39C1C9EBEF20095FBAB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
+		0BE5F3A21C9EBEF20095FBAB /* RateFinderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RateFinderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BE5F3A71C9EBEF20095FBAB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0BE5F3A81C9EBEF20095FBAB /* RateFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateFinderTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		330A36C72CE79AD300E5338D /* Models */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Models; sourceTree = "<group>"; };
+		330A36C82CE79ADE00E5338D /* Views */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Views; sourceTree = "<group>"; };
+		330A36CB2CE79AFF00E5338D /* Classes */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Classes; sourceTree = "<group>"; };
+		330A36D22CE9652900E5338D /* Controllers */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Controllers; sourceTree = "<group>"; };
+		330A36E22CEBA7B000E5338D /* Resources */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Resources; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0BE5F3861C9EBEF20095FBAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BE5F39F1C9EBEF20095FBAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0BE5F3801C9EBEF20095FBAB = {
+			isa = PBXGroup;
+			children = (
+				0BE5F38B1C9EBEF20095FBAB /* RateFinder */,
+				0BE5F3A51C9EBEF20095FBAB /* RateFinderTests */,
+				0BE5F38A1C9EBEF20095FBAB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0BE5F38A1C9EBEF20095FBAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0BE5F3891C9EBEF20095FBAB /* RateFinder.app */,
+				0BE5F3A21C9EBEF20095FBAB /* RateFinderTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0BE5F38B1C9EBEF20095FBAB /* RateFinder */ = {
+			isa = PBXGroup;
+			children = (
+				330A36E22CEBA7B000E5338D /* Resources */,
+				330A36D22CE9652900E5338D /* Controllers */,
+				330A36CB2CE79AFF00E5338D /* Classes */,
+				330A36C82CE79ADE00E5338D /* Views */,
+				330A36C72CE79AD300E5338D /* Models */,
+				0BE5F3991C9EBEF20095FBAB /* Images.xcassets */,
+				0BE5F39B1C9EBEF20095FBAB /* LaunchScreen.xib */,
+				0BE5F38C1C9EBEF20095FBAB /* Supporting Files */,
+			);
+			path = RateFinder;
+			sourceTree = "<group>";
+		};
+		0BE5F38C1C9EBEF20095FBAB /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				0BE5F38D1C9EBEF20095FBAB /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		0BE5F3A51C9EBEF20095FBAB /* RateFinderTests */ = {
+			isa = PBXGroup;
+			children = (
+				0BE5F3A81C9EBEF20095FBAB /* RateFinderTests.swift */,
+				0BE5F3A61C9EBEF20095FBAB /* Supporting Files */,
+			);
+			path = RateFinderTests;
+			sourceTree = "<group>";
+		};
+		0BE5F3A61C9EBEF20095FBAB /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				0BE5F3A71C9EBEF20095FBAB /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0BE5F3881C9EBEF20095FBAB /* RateFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0BE5F3AC1C9EBEF20095FBAB /* Build configuration list for PBXNativeTarget "RateFinder" */;
+			buildPhases = (
+				0BE5F3851C9EBEF20095FBAB /* Sources */,
+				0BE5F3861C9EBEF20095FBAB /* Frameworks */,
+				0BE5F3871C9EBEF20095FBAB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				330A36C72CE79AD300E5338D /* Models */,
+				330A36C82CE79ADE00E5338D /* Views */,
+				330A36CB2CE79AFF00E5338D /* Classes */,
+				330A36D22CE9652900E5338D /* Controllers */,
+				330A36E22CEBA7B000E5338D /* Resources */,
+			);
+			name = RateFinder;
+			productName = RateFinder;
+			productReference = 0BE5F3891C9EBEF20095FBAB /* RateFinder.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0BE5F3A11C9EBEF20095FBAB /* RateFinderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0BE5F3AF1C9EBEF20095FBAB /* Build configuration list for PBXNativeTarget "RateFinderTests" */;
+			buildPhases = (
+				0BE5F39E1C9EBEF20095FBAB /* Sources */,
+				0BE5F39F1C9EBEF20095FBAB /* Frameworks */,
+				0BE5F3A01C9EBEF20095FBAB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0BE5F3A41C9EBEF20095FBAB /* PBXTargetDependency */,
+			);
+			name = RateFinderTests;
+			productName = RateFinderTests;
+			productReference = 0BE5F3A21C9EBEF20095FBAB /* RateFinderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0BE5F3811C9EBEF20095FBAB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0600;
+				ORGANIZATIONNAME = RateFinder;
+				TargetAttributes = {
+					0BE5F3881C9EBEF20095FBAB = {
+						CreatedOnToolsVersion = 6.0.1;
+						LastSwiftMigration = 1600;
+					};
+					0BE5F3A11C9EBEF20095FBAB = {
+						CreatedOnToolsVersion = 6.0.1;
+						TestTargetID = 0BE5F3881C9EBEF20095FBAB;
+					};
+				};
+			};
+			buildConfigurationList = 0BE5F3841C9EBEF20095FBAB /* Build configuration list for PBXProject "RateFinder" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				en,
+				Base,
+			);
+			mainGroup = 0BE5F3801C9EBEF20095FBAB;
+			productRefGroup = 0BE5F38A1C9EBEF20095FBAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0BE5F3881C9EBEF20095FBAB /* RateFinder */,
+				0BE5F3A11C9EBEF20095FBAB /* RateFinderTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0BE5F3871C9EBEF20095FBAB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BE5F39D1C9EBEF20095FBAB /* LaunchScreen.xib in Resources */,
+				0BE5F39A1C9EBEF20095FBAB /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BE5F3A01C9EBEF20095FBAB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0BE5F3851C9EBEF20095FBAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0BE5F39E1C9EBEF20095FBAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BE5F3A91C9EBEF20095FBAB /* RateFinderTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0BE5F3A41C9EBEF20095FBAB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0BE5F3881C9EBEF20095FBAB /* RateFinder */;
+			targetProxy = 0BE5F3A31C9EBEF20095FBAB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		0BE5F39B1C9EBEF20095FBAB /* LaunchScreen.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0BE5F39C1C9EBEF20095FBAB /* Base */,
+			);
+			name = LaunchScreen.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0BE5F3AA1C9EBEF20095FBAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RateFinder_BODY = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		0BE5F3AB1C9EBEF20095FBAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RateFinder_BODY = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0BE5F3AD1C9EBEF20095FBAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = V36658JRQ5;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_FILE = RateFinder/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rate Finder";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.RateFinder.RateFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0BE5F3AE1C9EBEF20095FBAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = V36658JRQ5;
+				INFOPLIST_FILE = RateFinder/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rate Finder";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.RateFinder.RateFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0BE5F3B01C9EBEF20095FBAB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = RateFinderTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.RateFinder.RateFinderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RateFinder.app/RateFinder";
+			};
+			name = Debug;
+		};
+		0BE5F3B11C9EBEF20095FBAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = RateFinderTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.RateFinder.RateFinderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RateFinder.app/RateFinder";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0BE5F3841C9EBEF20095FBAB /* Build configuration list for PBXProject "RateFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BE5F3AA1C9EBEF20095FBAB /* Debug */,
+				0BE5F3AB1C9EBEF20095FBAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0BE5F3AC1C9EBEF20095FBAB /* Build configuration list for PBXNativeTarget "RateFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BE5F3AD1C9EBEF20095FBAB /* Debug */,
+				0BE5F3AE1C9EBEF20095FBAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0BE5F3AF1C9EBEF20095FBAB /* Build configuration list for PBXNativeTarget "RateFinderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BE5F3B01C9EBEF20095FBAB /* Debug */,
+				0BE5F3B11C9EBEF20095FBAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0BE5F3811C9EBEF20095FBAB /* Project object */;
+}
